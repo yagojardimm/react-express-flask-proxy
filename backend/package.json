@@ -1,5 +1,5 @@
 {
-  "name": "backend-atividade-frontend-integracao",
+  "name": "multi-backend-express-auth",
   "version": "1.0.0",
   "description": "autenticação JWT e CRUD de usuários via Express + MongoDB",
   "main": "index.js",
